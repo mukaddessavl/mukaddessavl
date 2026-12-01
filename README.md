@@ -22,7 +22,7 @@
 ## 🛠️ Araçlar
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="araçlar" />
+  <img src="https://skillicons.dev/icons?i=python,github,vscode" alt="araçlar" />
 </p>
 
 ## 🚀 Projelerim

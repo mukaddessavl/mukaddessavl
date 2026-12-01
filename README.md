@@ -25,6 +25,20 @@
   <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="araçlar" />
 </p>
 
+## 🚀 Projelerim
+
+### 🎓 Shepidi Soft Academy
+
+Yazılım akademisi platformu.
+
+[![Siteyi Ziyaret Et](https://img.shields.io/badge/Ziyaret_Et-shepidisoftacademy.com-d81b78?style=for-the-badge&labelColor=000000)](https://www.shepidisoftacademy.com/)
+
+### ⇄ UniGo Takas
+
+Üniversite öğrencileri için eşya takas platformu.
+
+[![Siteyi Ziyaret Et](https://img.shields.io/badge/Ziyaret_Et-unigoasu.com-d81b78?style=for-the-badge&labelColor=000000)](https://uni-go-web-sigma.vercel.app/)
+
 ## 📊 GitHub İstatistiklerim
 
 <p align="center">

@@ -1,0 +1,43 @@
+name: Generate Snake Animation
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # her gün
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Generate the snake animation
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: mukaddessavl
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=#d81b78&color_dots=#161616,#4a0f2e,#7a1650,#ac1a66,#d81b78
+
+      - name: Add black background
+        run: |
+          sed -i 's|\(<svg[^>]*>\)|\1<rect x="-1000" y="-1000" width="4000" height="4000" fill="#000000"/>|' dist/github-contribution-grid-snake.svg
+
+      - name: Push to the output branch
+        run: |
+          cd dist
+          git init -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -m "Generate snake animation"
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git push -f origin output
